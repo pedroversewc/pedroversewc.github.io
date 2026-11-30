@@ -16,3 +16,20 @@
 .school-label{display:inline-block;margin:0 0 12px;padding:5px 10px;border:1px solid #b8d0d9;border-radius:999px;background:#e6f0f2;color:#344f5a;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
 @media(max-width:700px){.projects-head{align-items:start;flex-direction:column}.project-card{grid-template-columns:1fr;gap:20px}.project-art{min-height:170px}.project-copy h3{font-size:1.7rem}}
 
+
+.project-list{display:grid;gap:24px}
+.project-art{aspect-ratio:8/5;min-height:0;background:#eceae3}
+.project-art:before,.project-art:after{content:none}
+.project-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.project-card{grid-template-columns:1fr 1fr}
+a.project-card:focus-visible,.button:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+article.project-card:hover{transform:none;box-shadow:none}
+.status{display:inline-block;margin:0 0 12px;padding:4px 12px;border-radius:999px;font-size:.82rem;font-weight:700}
+.status.live{background:#dff3e4;color:#14532d}
+.status.dev{background:#fdf0cd;color:#6b4a00}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.tags li{padding:3px 11px;border:1px solid #d9d6cc;border-radius:999px;background:#fff;font-size:.85rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.button.ghost{background:transparent}
+@media(max-width:700px){.project-card{grid-template-columns:1fr;padding:18px}header{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.project-card{transition:none}}
