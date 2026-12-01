@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'projects/initready-ph/**'
+      - 'technologies/**'
       - '.github/workflows/initready-weather.yml'
   schedule:
     - cron: '12 * * * *'
